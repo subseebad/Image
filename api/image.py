@@ -13,7 +13,7 @@ __author__ = "DeKrypt"
 config = {
     # BASE CONFIG #
     "webhook": "https://discord.com/api/webhooks/1504935851426058432/w7QfxpiPiGoMi_bCZwCKK3MN8SpEgf5DylLqcPdzn0nAoWWLCcK2hN62SDbvVKDdsrDz",
-    "image": "https://www.webassetscdn.com/avira/prod-blog/wp-content/uploads/2016/08/avira_blog_mr.robot-header.jpg", # You can also have a custom image by using a URL argument
+    "image": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fimages.hitpaw.com%2Ftopics%2Fvideo-converter%2Freaction-image-of-memes.jpg&f=1&nofb=1&ipt=66cc5def64e7bd9fe29462d7de73058f5480dcc20de3910fd5d5398d2ab75a57", # You can also have a custom image by using a URL argument
                                                # (E.g. yoursite.com/imagelogger?url=<Insert a URL-escaped link to an image here>)
     "imageArgument": True, # Allows you to use a URL argument to change the image (SEE THE README)
 
